@@ -1,0 +1,9 @@
+C:\Users\User\source\repos\KPO6\KPO6\bin\Release\KPO6.exe.config
+C:\Users\User\source\repos\KPO6\KPO6\bin\Release\KPO6.exe
+C:\Users\User\source\repos\KPO6\KPO6\bin\Release\KPO6.pdb
+C:\Users\User\source\repos\KPO6\KPO6\obj\Release\KPO6.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\KPO6\KPO6\obj\Release\KPO6.Properties.Resources.resources
+C:\Users\User\source\repos\KPO6\KPO6\obj\Release\KPO6.csproj.GenerateResource.cache
+C:\Users\User\source\repos\KPO6\KPO6\obj\Release\KPO6.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\KPO6\KPO6\obj\Release\KPO6.exe
+C:\Users\User\source\repos\KPO6\KPO6\obj\Release\KPO6.pdb
